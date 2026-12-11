@@ -1,4 +1,5 @@
 # https://stepik.org/lesson/2077917/step/18?unit=2107843
+
 from typing import Protocol
 
 
